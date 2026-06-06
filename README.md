@@ -11,7 +11,7 @@ personas revisen tu trabajo antes de integrarlo al proyecto principal.
 
 - `saludar.py` — un pequeño script que saluda al usuario.
 
-## Como ejecutar
+## Cómo ejecutar
 
 ```bash
 python saludar.py

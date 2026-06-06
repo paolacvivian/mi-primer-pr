@@ -17,4 +17,8 @@ personas revisen tu trabajo antes de integrarlo al proyecto principal.
 python saludar.py
 ```
 
+## Autora
+
+Hecho con cariño por **Paola** (paolacvivian) 💜
+
 ¡Bienvenido a tu primer PR!
